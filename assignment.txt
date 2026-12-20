@@ -1,0 +1,10 @@
+
+What I Learned About GitHub
+
+1. GitHub is a platform used to store and manage project files.
+2. A repository is a place where project files and their history are stored.
+3. A branch is a separate version of a project used to make changes safely.
+4. The main branch contains the main version of the project.
+5. A Pull Request is used to propose changes from one branch to another.
+6. Merging a Pull Request combines the changes into the main branch.
+7. GitHub helps developers collaborate and manage projects.
